@@ -1,0 +1,19 @@
+[
+  {
+    "name": "1.5-Story Home with Main-Floor Primary Suite",
+    "folder": "1 bedroom 1.5 bath 1-bedroom-1-5-bath-house-plans",
+    "image": "https://raw.githubusercontent.com/vj121/new_plans/main/plans/1-bedroom-1-5-bath-house-plans/thumb.jpg",
+    "dxfs": [
+      {
+        "name": "plan-level1.dxf",
+        "label": "Level 1",
+        "url": "https://raw.githubusercontent.com/vj121/new_plans/main/plans/1-bedroom-1-5-bath-house-plans/plan-level1.dxf"
+      },
+      {
+        "name": "plan-level2.dxf",
+        "label": "Level 2",
+        "url": "https://raw.githubusercontent.com/vj121/new_plans/main/plans/1-bedroom-1-5-bath-house-plans/plan-level2.dxf"
+      }
+    ]
+  }
+]
